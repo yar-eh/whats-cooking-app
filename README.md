@@ -13,7 +13,7 @@
 | ![Home Screen](screenshots/home.png) | ![Explore Screen](screenshots/explore.png) | ![Recipe Details](screenshots/recipe_details.png) |
 
 | Saved Favorites | Shopping List |
-|:----------------------------------------------:|:-----------------------------------------------:|
+|:---------------------------:|:----------------------------:|
 | ![Saved Favorites](screenshots/favourites.png) | ![Shopping List](screenshots/shopping_list.png) |
 
 ---
